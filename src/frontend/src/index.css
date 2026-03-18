@@ -1,0 +1,76 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("/assets/fonts/PlusJakartaSans.woff2") format("woff2");
+  font-weight: 300 700;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Bricolage Grotesque";
+  src: url("/assets/fonts/BricolageGrotesque.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+@layer base {
+  :root {
+    --radius: 0.625rem;
+
+    /* Teal-mint color system */
+    /* #EAF6F3 light mint background → oklch ~0.962 0.025 168 */
+    --background: 0.962 0.025 168;
+    /* #0F1720 near-black → oklch ~0.145 0.02 240 */
+    --foreground: 0.145 0.02 240;
+    /* card: white */
+    --card: 1 0 0;
+    --card-foreground: 0.145 0.02 240;
+    --popover: 1 0 0;
+    --popover-foreground: 0.145 0.02 240;
+    /* primary: #3F8F7A muted teal-green → oklch ~0.58 0.09 168 */
+    --primary: 0.58 0.09 168;
+    --primary-foreground: 0.99 0 0;
+    /* secondary: light teal wash */
+    --secondary: 0.935 0.03 168;
+    --secondary-foreground: 0.145 0.02 240;
+    /* muted */
+    --muted: 0.935 0.02 168;
+    --muted-foreground: 0.45 0.02 220;
+    /* accent */
+    --accent: 0.88 0.05 168;
+    --accent-foreground: 0.145 0.02 240;
+    /* destructive */
+    --destructive: 0.577 0.245 27.325;
+    --destructive-foreground: 0.985 0 0;
+    /* border */
+    --border: 0.88 0.04 168;
+    --input: 0.88 0.04 168;
+    --ring: 0.58 0.09 168;
+    /* charts */
+    --chart-1: 0.58 0.09 168;
+    --chart-2: 0.65 0.12 150;
+    --chart-3: 0.45 0.08 185;
+    --chart-4: 0.72 0.1 140;
+    --chart-5: 0.38 0.07 200;
+    /* sidebar */
+    --sidebar: 0.985 0 0;
+    --sidebar-foreground: 0.145 0.02 240;
+    --sidebar-primary: 0.58 0.09 168;
+    --sidebar-primary-foreground: 0.99 0 0;
+    --sidebar-accent: 0.935 0.03 168;
+    --sidebar-accent-foreground: 0.145 0.02 240;
+    --sidebar-border: 0.88 0.04 168;
+    --sidebar-ring: 0.58 0.09 168;
+  }
+
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+  }
+}
